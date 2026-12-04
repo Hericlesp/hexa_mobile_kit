@@ -148,7 +148,7 @@ class DetalhesScreen extends StatelessWidget {
 
   Widget _buildInfoRow(String label, String value, {bool status = false}) {
     return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
+      padding: AppSpacing.only(bottom: AppSpacing.m),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
@@ -158,7 +158,7 @@ class DetalhesScreen extends StatelessWidget {
           ),
           status
               ? Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                  padding: AppSpacing.symmetric(horizontal: AppSpacing.s, vertical: AppSpacing.xs),
                   decoration: BoxDecoration(
                     color: AppColors.success.withOpacity(0.1),
                     borderRadius: BorderRadius.circular(AppSpacing.m),

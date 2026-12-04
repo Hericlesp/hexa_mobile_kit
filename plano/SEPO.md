@@ -114,8 +114,15 @@
 - [x] Configuração inicial do Flutter (pubspec, main.dart, dependências)
 - [x] Design System (cores, tipografia, espaçamentos)
 - [x] Componentes compartilhados (botões, inputs, cards, modais, etc.)
-- [x] Galeria de telas (screen_gallery.dart)
+- [x] Galeria de telas (screen_gallery.dart, category_gallery.dart, screen_preview.dart)
 - [x] Implementação das 20 telas do MVP
+- [x] Padronização AppBarWidget (12 telas corrigidas)
+- [x] Parâmetro centerTitle no AppBarWidget
+- [x] BottomNavigation customizado (home_screen.dart)
+- [x] Sistema de rotas nomeado (main.dart)
+- [x] Navegação funcional entre telas de autenticação
+- [x] Arquivos faltantes criados (app_routes.dart, category_gallery.dart, screen_preview.dart)
+- [x] Correção de estilos hardcoded (configuracoes_screen.dart, notificacoes_screen.dart, onboarding_screen.dart, detalhes_screen.dart, resumo_financeiro_screen.dart)
 - [ ] Revisão visual e responsividade
 - [ ] Implementação das demais categorias (54 telas restantes)
 - [ ] Documentação e versionamento

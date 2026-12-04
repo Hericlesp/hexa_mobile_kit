@@ -8,6 +8,7 @@ class AppBarWidget extends StatelessWidget implements PreferredSizeWidget {
   final List<Widget>? actions;
   final bool showBack;
   final VoidCallback? onBack;
+  final bool centerTitle;
 
   const AppBarWidget({
     super.key,
@@ -15,6 +16,7 @@ class AppBarWidget extends StatelessWidget implements PreferredSizeWidget {
     this.actions,
     this.showBack = false,
     this.onBack,
+    this.centerTitle = false,
   });
 
   @override
@@ -27,7 +29,7 @@ class AppBarWidget extends StatelessWidget implements PreferredSizeWidget {
           fontWeight: FontWeight.w600,
         ),
       ),
-      centerTitle: false,
+      centerTitle: centerTitle,
       automaticallyImplyLeading: showBack,
       leading: showBack
           ? IconButton(

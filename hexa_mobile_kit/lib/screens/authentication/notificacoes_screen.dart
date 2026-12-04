@@ -39,7 +39,7 @@ class _NotificacoesScreenState extends State<NotificacoesScreen> {
         itemBuilder: (context, index) {
           final notif = _notificacoes[index];
           return Card(
-            margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+            margin: AppSpacing.symmetric(horizontal: AppSpacing.m, vertical: AppSpacing.s),
             elevation: 0,
             color: notif['lida'] == 'true' ? AppColors.surface : AppColors.primaryLight,
             shape: RoundedRectangleBorder(

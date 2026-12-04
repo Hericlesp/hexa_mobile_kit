@@ -44,7 +44,7 @@ class OnboardingScreen extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: List.generate(3, (index) {
                   return Container(
-                    margin: const EdgeInsets.symmetric(horizontal: 4),
+                    margin: AppSpacing.symmetric(horizontal: AppSpacing.xs),
                     width: 8,
                     height: 8,
                     decoration: BoxDecoration(

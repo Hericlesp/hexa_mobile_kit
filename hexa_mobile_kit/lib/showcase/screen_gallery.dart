@@ -113,7 +113,7 @@ class ScreenGallery extends StatelessWidget {
         onTap: () {},
         borderRadius: BorderRadius.circular(16),
         child: Padding(
-          padding: const EdgeInsets.all(16),
+          padding: AppSpacing.all(AppSpacing.m),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [

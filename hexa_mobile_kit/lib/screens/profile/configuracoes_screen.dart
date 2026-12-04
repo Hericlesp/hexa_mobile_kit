@@ -91,7 +91,7 @@ class _ConfiguracoesScreenState extends State<ConfiguracoesScreen> {
             trailing: const Icon(Icons.chevron_right, color: AppColors.textSecondary),
             onTap: () {},
           ),
-          const SizedBox(height: 40),
+          SizedBox(height: AppSpacing.xxl),
         ],
       ),
     );
@@ -99,13 +99,12 @@ class _ConfiguracoesScreenState extends State<ConfiguracoesScreen> {
 
   Widget _buildSectionTitle(String title) {
     return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
+      padding: AppSpacing.only(left: 16, top: 16, right: 16, bottom: 8),
       child: Text(
         title,
-        style: const TextStyle(
-          fontSize: 12,
+        style: AppTypography.caption(
+          color: AppColors.textSecondary,
           fontWeight: FontWeight.w600,
-          color: Colors.grey,
         ),
       ),
     );
@@ -125,11 +124,11 @@ class _ConfiguracoesScreenState extends State<ConfiguracoesScreen> {
       ),
       title: Text(
         title,
-        style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
+        style: AppTypography.bodyLarge(color: AppColors.textPrimary),
       ),
       subtitle: Text(
         subtitle,
-        style: const TextStyle(fontSize: 14, color: Colors.grey),
+        style: AppTypography.bodySmall(color: AppColors.textSecondary),
       ),
       trailing: trailing,
       onTap: onTap,

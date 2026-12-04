@@ -152,7 +152,7 @@ class ResumoFinanceiroScreen extends StatelessWidget {
 
   Widget _buildCategoriaRow(String nome, String valor, Color cor, double porcentagem) {
     return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
+      padding: AppSpacing.only(bottom: AppSpacing.m),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
